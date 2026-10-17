@@ -10,9 +10,8 @@ Welcome to the **Charge Reservation** project wiki!
 * Ben Traxel      - traxelben
 
 # Project Deliverables
-## Part1:
-
 ## Part2:
+[Product Backlog](https://github.com/orgs/CMPUT301F26charge/projects/5)
 
 ## Part3:
 
