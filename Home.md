@@ -11,5 +11,3 @@ Team Members:
 - [[UI Mockups](https://github.com/CMPUT301F26charge/charge-reservation/wiki/UI-Mockups)](https://github.com/CMPUT301F26charge/charge-reservation/wiki/UI-Mockups)
 - [[Storyboards](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Storyboards)](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Storyboards)
 - [[CRC Cards](https://github.com/CMPUT301F26charge/charge-reservation/wiki/CRC-Cards)](https://github.com/CMPUT301F26charge/charge-reservation/wiki/CRC-Cards)
-- [[Meeting Minutes and Sprint Planning](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Meetings-and-Sprints)](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Meetings-and-Sprints)
-- [[Team Members](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Team)](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Team)
