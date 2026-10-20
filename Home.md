@@ -4,13 +4,13 @@ Welcome to the **Charge Reservation** project wiki!
 
 ## Team Members
 
-| Name | GitHub |
-| --- | --- |
-| Tingjun Chen | [2910894473](https://github.com/2910894473) |
-| Ali Jafar | [alijafar313](https://github.com/alijafar313) |
-| Ben Traxel | [traxelben](https://github.com/traxelben) |
-| Thato Olayinka | [thato2073-svg](https://github.com/thato2073-svg) |
-| Solomon Olaleye | [fehinsolos](https://github.com/fehinsolos) |
+| Name | GitHub | CCID |
+| --- | --- | --- |
+| Tingjun Chen | [2910894473](https://github.com/2910894473) | tingjun1 |
+| Ali Jafar | [alijafar313](https://github.com/alijafar313) | ajafar |
+| Ben Traxel | [traxelben](https://github.com/traxelben) | btraxel |
+| Thato Olayinka | [thato2073-svg](https://github.com/thato2073-svg) | otolayin |
+| Solomon Olaleye | [fehinsolos](https://github.com/fehinsolos) | folaleye |
 
 ---
 
