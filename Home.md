@@ -24,7 +24,10 @@ Welcome to the **Charge Reservation** project wiki!
 - [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F26charge/charge-reservation/wiki/UI-Mockups-and-Storyboard-Sequences)
 
 ### Part 3 — Halfway Checkpoint
-
+- UI Mockups and Storyboard Sequences
+- UML diagram
+- Code Documentation
+- Sprint Planning and Reviews
 
 ### Part 4 — Final Checkpoint
 
