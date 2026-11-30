@@ -31,4 +31,8 @@ Welcome to the **Charge Reservation** project wiki!
 - [APK release](https://github.com/CMPUT301F26charge/charge-reservation/releases/tag/part3)
 
 ### Part 4 — Final Checkpoint
-
+- [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Part-3-UI-Mockups-and-Storyboard-Sequences)
+- [UML diagram](https://github.com/CMPUT301F26charge/charge-reservation/wiki/UML-diagram)
+- [Code Documentation](https://github.com/CMPUT301F26charge/charge-reservation/tree/main/android/app/build/dokka/html)
+- [Sprint Planning and Reviews](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Sprint-Planning-and-Reviews)
+- [APK release](https://github.com/CMPUT301F26charge/charge-reservation/releases/tag/part3)
