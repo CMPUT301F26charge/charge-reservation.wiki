@@ -10,7 +10,7 @@
 <img width="420" height="600" alt="Sprint 2 1" src="https://github.com/user-attachments/assets/67f0dc8a-386b-4d9b-9c59-6f738444ba0b" />
 
 
-
+\n
 
 <img width="420" height="600" alt="Sprint 2 2" src="https://github.com/user-attachments/assets/0ac76166-6ec6-4c11-8da0-99bda3e41aae" />
 
