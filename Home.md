@@ -32,7 +32,7 @@ Welcome to the **Charge Reservation** project wiki!
 
 ### Part 4 — Final Checkpoint
 - [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Part-4-UI-Mockups-and-Storyboard-Sequences)
-- [UML diagram](https://github.com/CMPUT301F26charge/charge-reservation/wiki/UML-diagram)
+- [UML diagram](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Part-4-UML-diagram)
 - [Code Documentation](https://github.com/CMPUT301F26charge/charge-reservation/tree/main/Kdoc)
 - [Sprint Planning and Reviews](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Sprint-Planning-and-Reviews)
 - [APK release]()
