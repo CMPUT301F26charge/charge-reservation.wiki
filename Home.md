@@ -35,4 +35,4 @@ Welcome to the **Charge Reservation** project wiki!
 - [UML diagram](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Part-4-UML-diagram)
 - [Code Documentation](https://github.com/CMPUT301F26charge/charge-reservation/tree/main/Kdoc)
 - [Sprint Planning and Reviews](https://github.com/CMPUT301F26charge/charge-reservation/wiki/Sprint-Planning-and-Reviews)
-- [APK release]()
+- [APK release](https://github.com/CMPUT301F26charge/charge-reservation/releases/tag/Project_part_4_release)
